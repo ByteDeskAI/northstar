@@ -1,3 +1,4 @@
+import type { ReactElement } from 'react';
 import { Progress, StatePill, type Tone } from '@ryanhelms/ui';
 import type { NorthStarScorecardRow } from '../../../../lib/core/types.mts';
 
@@ -14,9 +15,9 @@ const HEALTH_TONE: Record<NorthStarScorecardRow['health'], Tone> = {
 };
 
 /** Atomic Design — Molecule: North Star progress summary card. */
-export function ScorecardCard({ row }: ScorecardCardProps) {
+export function ScorecardCard({ row }: ScorecardCardProps): ReactElement {
   return (
-    <article className="ns-scorecard-card" aria-label={`${row.id} ${row.title}`}>
+    <article className="panel panel-b ns-scorecard-card" aria-label={`${row.id} ${row.title}`}>
       <div className="ns-scorecard-head">
         <span className="ns-mono">
           <strong>{row.id}</strong>

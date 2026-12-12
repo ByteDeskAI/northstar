@@ -1,3 +1,4 @@
+import type { ReactElement } from 'react';
 import { Button, Tag } from '@ryanhelms/ui';
 import type { RoadmapStep } from '../../../../lib/core/types.mts';
 import { StatusIndicator } from '../atoms/StatusIndicator';
@@ -18,10 +19,10 @@ export function StepInspectorCard({
   onPromote,
   canUndo,
   onUndo,
-}: StepInspectorCardProps) {
+}: StepInspectorCardProps): ReactElement {
   if (!step) {
     return (
-      <aside className="ns-inspector" aria-label="Step inspector">
+      <aside className="panel panel-b ns-inspector" aria-label="Step inspector">
         <p className="ns-muted">Select any node in the Dependency DAG to inspect metadata, exit criteria, and tri-agent consensus.</p>
       </aside>
     );
@@ -30,10 +31,10 @@ export function StepInspectorCard({
   const isDeferred = step.tier === 'maybe-later' || step.tier === 'moonshot' || step.status === 'parked';
 
   return (
-    <aside className="ns-inspector" aria-label={`Inspecting ${step.id}`}>
+    <aside className="panel panel-b ns-inspector" aria-label={`Inspecting ${step.id}`}>
       <div>
         <div className="ns-mono ns-muted">{step.id} · horizon:{step.horizon}</div>
-        <h3 style={{ margin: '0.2rem 0 0.45rem' }}>{step.title}</h3>
+        <h3>{step.title}</h3>
         <div className="ns-inspector-badges">
           <TierChip tier={step.tier} />
           <StatusIndicator status={step.status} />
@@ -66,9 +67,7 @@ export function StepInspectorCard({
       </dl>
 
       <div>
-        <div className="ns-mono ns-muted" style={{ marginBottom: '0.35rem' }}>
-          TRI-AGENT CONSENSUS
-        </div>
+        <div className="label">TRI-AGENT CONSENSUS</div>
         <ul className="ns-consensus-list">
           <li>
             <strong>Claude (Strategist):</strong> {step.consensus.claude || 'n/a'}
