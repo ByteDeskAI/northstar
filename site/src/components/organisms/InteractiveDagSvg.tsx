@@ -1,4 +1,4 @@
-import type { KeyboardEvent } from 'react';
+import type { KeyboardEvent, ReactElement } from 'react';
 import { HORIZONS, type GraphAnalysis, type RoadmapStep, type StepHorizon } from '../../../../lib/core/types.mts';
 
 export interface InteractiveDagSvgProps {
@@ -36,7 +36,7 @@ export function InteractiveDagSvg({
   analysis,
   selectedStepId,
   onSelectStep,
-}: InteractiveDagSvgProps) {
+}: InteractiveDagSvgProps): ReactElement {
   const activeHorizons = HORIZONS.filter((h) => steps.some((s) => s.horizon === h && s.status !== 'superseded'));
   const positioned = new Map<string, PositionedNode>();
   let maxRows = 1;
@@ -67,7 +67,7 @@ export function InteractiveDagSvg({
   };
 
   return (
-    <div className="ns-dag-frame">
+    <div className="panel panel-b ns-dag-frame">
       <svg
         className="ns-dag-svg"
         viewBox={`0 0 ${width} ${height}`}

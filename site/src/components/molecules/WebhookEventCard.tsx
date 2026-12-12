@@ -1,3 +1,4 @@
+import type { ReactElement } from 'react';
 import { StatePill, Tag, type Tone } from '@ryanhelms/ui';
 import type { WebhookRoutingDecision } from '../../../../lib/core/webhook-router.mts';
 
@@ -6,11 +7,11 @@ export interface WebhookEventCardProps {
 }
 
 /** Atomic Design — Molecule: Displays an EIP Content-Based Webhook Router decision. */
-export function WebhookEventCard({ decision }: WebhookEventCardProps) {
+export function WebhookEventCard({ decision }: WebhookEventCardProps): ReactElement {
   if (!decision) {
     return (
-      <div className="ns-webhook-panel" aria-live="polite">
-        <div className="ns-mono ns-muted">WEBHOOK ROUTER OUTPUT</div>
+      <div className="panel panel-b ns-webhook-panel" aria-live="polite">
+        <div className="label">WEBHOOK ROUTER OUTPUT</div>
         <p className="ns-muted" style={{ margin: 0 }}>
           Trigger any GitHub Webhook event preset to execute the browser-native EIP Content-Based Router and inspect Recipient List dispatches.
         </p>
@@ -30,7 +31,7 @@ export function WebhookEventCard({ decision }: WebhookEventCardProps) {
           : 'noop';
 
   return (
-    <div className="ns-webhook-panel" aria-live="polite">
+    <div className="panel panel-b ns-webhook-panel" aria-live="polite">
       <div className="ns-scorecard-head">
         <span className="ns-mono">
           <strong>{decision.ruleMatched}</strong>
@@ -56,7 +57,7 @@ export function WebhookEventCard({ decision }: WebhookEventCardProps) {
                 {d.agentBusRoom && <Tag>room:{d.agentBusRoom}</Tag>}
                 {d.stepId && <Tag>{d.stepId}</Tag>}
               </div>
-              <div style={{ fontSize: '0.875rem' }}>{d.reason}</div>
+              <div>{d.reason}</div>
               {d.githubActions && d.githubActions.length > 0 && (
                 <div className="ns-muted ns-mono">actions: {d.githubActions.join(' → ')}</div>
               )}

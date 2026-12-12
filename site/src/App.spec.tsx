@@ -1,6 +1,7 @@
-import { fireEvent, render, screen } from '@testing-library/react';
+import { fireEvent, render, screen, within } from '@testing-library/react';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { App } from './App';
+import type { GuideExtension } from './templates/GuideSite';
 import { resolveVersionMeta } from '../scripts/resolve-version.mjs';
 
 const TEST_META = {
@@ -32,6 +33,26 @@ describe('Plugin site template', () => {
     fireEvent.click(docsLinks[0]!);
     expect(window.location.pathname).toBe('/docs');
     expect(screen.getByRole('heading', { level: 1, name: /documentation/i })).toBeInTheDocument();
+  });
+
+  it('keeps the workbench by default and shares docs navigation with an opt-in guide', () => {
+    const extension: GuideExtension = {
+      navigation: [{ label: 'Roadmap guide', href: '/guide' }],
+      entries: [],
+      renderPage: (path) => <h1>Roadmap guide {path}</h1>,
+    };
+    const { rerender } = render(<App meta={TEST_META} />);
+    const graph = { name: /Interactive Northstar Roadmap Dependency Graph/i };
+    expect(screen.getByRole('img', graph)).toBeInTheDocument();
+    expect(screen.queryByRole('link', { name: 'Roadmap guide' })).not.toBeInTheDocument();
+
+    rerender(<App meta={TEST_META} extension={extension} />);
+    expect(screen.queryByRole('img', graph)).not.toBeInTheDocument();
+    const nav = within(screen.getByRole('navigation', { name: 'Primary' }));
+    fireEvent.click(nav.getByRole('link', { name: 'Documentation' }));
+    expect(screen.getByRole('heading', { level: 1, name: /documentation/i })).toBeInTheDocument();
+    fireEvent.click(nav.getByRole('link', { name: 'Roadmap guide' }));
+    expect(screen.getByRole('heading', { name: 'Roadmap guide /guide' })).toBeInTheDocument();
   });
 
   it('switches harness install commands when selecting another tab', () => {

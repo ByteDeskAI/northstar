@@ -1,5 +1,11 @@
 # Documentation Log
 
+## 2026-12-12
+
+- Documented the [Northstar workbench and optional guide](architecture/patterns.md), shared Helms styles and locally served fonts.
+- Added the dependency preview command, the guarantee that failed lookups leave manifests unchanged, and the verification and GitHub App token requirements for direct updates. The workflow falls back to a pull request when either requirement is unmet.
+- Aligned the local dependency preview with the workflow. Both check only `site/`. Regenerating the workflow preserves that scope and `direct` mode.
+
 ## 2026-12-11
 
 - Shipped `northstar` v0.4.0 Harness SPI Migration (`lib/runtime/spi-port.mts`, `lib/runtime/spi-provider.mts`, `capabilities.json`): migrated `detectEnvironment`/`detectEnvironmentAsync`, `AgentBusSubprocessWorker` + `dispatchWebhookDecisionViaSpi`, `WebhookRouter` + Cloudflare Worker `/webhooks/agent-messaging` (`MessagingWebhookVerifierStrategy`), `northstar-swarm`, and DLP hygiene gates to consume `agent-messaging@1` (`status`, `send`, `rooms`, `peers`, `webhook-verify`), `harness-discovery@1` (`detect`, `resolve-homes`), `agent-invocation@0.1` (`list-targets`, `invoke-turn`, `fanout`, `list-sessions`), and `dlp-sanitizer@0.1` (`scan-payload`, `redact-payload`) with clean fail-open/fail-closed fallbacks, and registered Northstar as a `context-provider@1` SPI provider (`spi-provider` / `spi-register`).
