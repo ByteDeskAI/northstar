@@ -2,6 +2,10 @@
 
 All notable changes to `northstar` will be documented in this file.
 
+## [0.4.1] - 2026-12-12
+
+- The extension package and website now identify Helms-AI/northstar as their source repository.
+
 ## [0.3.0] - 2026-12-11
 
 ### Added

@@ -1,7 +1,7 @@
 {
   "name": "northstar",
   "displayName": "Northstar",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "headline": "Autonomous tri-agent roadmaps, trajectories & webhook routing",
   "summary": "Continuously evolve every repository's roadmap using Antigravity, Claude Code, and Codex — backed by standard GitHub Wikis, Mermaid dependency DAGs, Issues, Discussions, Milestones, Projects v2, and an event-driven EIP webhook router.",
   "marketplace": "ryanhelms/marketplace",
@@ -90,6 +90,11 @@
     }
   ],
   "releases": [
+    {
+      "version": "0.4.1",
+      "date": "2026-12-12",
+      "summary": "The extension package and website now identify Helms-AI/northstar as their source repository."
+    },
     {
       "version": "0.4.0",
       "date": "2026-12-11",
