@@ -93,7 +93,21 @@
     {
       "title": "Run strict typechecks, Node 24 tests, and Atomic Design site verification",
       "harnessPrompt": "Check the TypeScript types, run the project tests and verify the site tests in order.",
-      "command": "npm run typecheck && npm test && npm run site:test"
+      "command": "npm run typecheck && npm test && npm run site:test",
+      "steps": [
+        {
+          "harnessPrompt": "Check Northstar’s TypeScript types.",
+          "command": "npm run typecheck"
+        },
+        {
+          "harnessPrompt": "Run the Northstar test suite.",
+          "command": "npm test"
+        },
+        {
+          "harnessPrompt": "Run the website verification suite.",
+          "command": "npm run site:test"
+        }
+      ]
     }
   ],
   "releases": [
