@@ -13,18 +13,21 @@
     {
       "id": "claude",
       "label": "Claude Code",
+      "harnessPrompt": "Install Northstar in Claude Code from ryanhelms/marketplace.",
       "command": "/plugin install northstar --marketplace ryanhelms/marketplace",
       "note": "Restart Claude Code after install to activate the northstar MCP server and skills."
     },
     {
       "id": "codex",
       "label": "OpenAI Codex",
+      "harnessPrompt": "Add the ryanhelms plugin marketplace from GitHub to Codex.",
       "command": "codex plugin marketplace add https://github.com/ryanhelms/marketplace",
       "note": "Enable northstar@ryanhelms via /plugins."
     },
     {
       "id": "antigravity",
       "label": "Google Antigravity",
+      "harnessPrompt": "Copy Northstar from the marketplace checkout to ~/.gemini/config/plugins/northstar.",
       "command": "cp -R plugins/northstar ~/.gemini/config/plugins/northstar",
       "note": "Ships native .antigravity-plugin/plugin.json, mcp_config.json, and /swarm workflows."
     }
@@ -74,18 +77,22 @@
   "quickstart": [
     {
       "title": "Bootstrap a repo's canonical GitHub Wiki & standardized labels",
+      "harnessPrompt": "Use Northstar to initialize this repository’s GitHub wiki and standard labels.",
       "command": "node scripts/northstar.mts init"
     },
     {
       "title": "Emit a ready-to-run Antigravity /swarm statement (full-auto hybrid mode)",
+      "harnessPrompt": "Prepare a Northstar swarm statement I can use in Antigravity.",
       "command": "node scripts/northstar.mts swarm-statement"
     },
     {
       "title": "Run as a native agent-bus SubprocessExtension worker (protocol v1)",
+      "harnessPrompt": "Start Northstar as an Agent Bus subprocess extension.",
       "command": "node scripts/northstar.mts extension"
     },
     {
       "title": "Run strict typechecks, Node 24 tests, and Atomic Design site verification",
+      "harnessPrompt": "Check the TypeScript types, run the project tests and verify the site tests in order.",
       "command": "npm run typecheck && npm test && npm run site:test"
     }
   ],

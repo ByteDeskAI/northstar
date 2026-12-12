@@ -11,6 +11,8 @@ import spaceGrotesk from '@helms-ai/ui/css/fonts/OFL-space-grotesk.txt?url&no-in
 import { StrictMode, useLayoutEffect, type ReactElement } from 'react';
 import { createRoot } from 'react-dom/client';
 import { App } from './App';
+import { CommandGuide } from '@helms-ai/ui';
+import { lookupExample, siteWithExamples } from './commandExamples';
 
 function Site(): ReactElement {
   useLayoutEffect(() => {
@@ -33,7 +35,8 @@ function Site(): ReactElement {
       <link rel="license" href={geist} title="Geist" />
       <link rel="license" href={geistMono} title="Geist Mono" />
       <link rel="license" href={spaceGrotesk} title="Space Grotesk" />
-      <App />
+      <App config={siteWithExamples} />
+      <CommandGuide lookup={lookupExample} />
     </>
   );
 }
