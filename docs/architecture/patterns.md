@@ -6,8 +6,8 @@ status: stable
 tags: [architecture, typescript, gof, eip, atomic-design]
 generated:
   by: process:codex
-  at: "2026-12-12T16:21:45Z"
-stale_after: "2027-06-10T16:21:45Z"
+  at: "2026-12-12T18:52:58Z"
+stale_after: "2027-06-12T18:52:58Z"
 ---
 
 # Design Patterns & Strict TypeScript
@@ -47,6 +47,8 @@ Northstar runs **100% browser-native strict TypeScript** (`strict`, `noUnchecked
 The site uses the shared Helms design system from `@ryanhelms/tokens` and `@ryanhelms/ui`, followed by `@ryanhelms/docs` and local styles. The workbench uses square panels, theme tokens, visible keyboard focus and reduced-motion settings. The build serves Space Grotesk, Geist and Geist Mono locally as WOFF2 files and includes their Open Font Licenses.
 
 ## Preview and verify site dependency updates
+
+Use [Helms-AI/northstar](https://github.com/Helms-AI/northstar) as the repository in both `site/plugin.site.json` and `site/deploy.config.json`. The shared packages still use the `@ryanhelms` scope.
 
 With GitHub Packages read access, run `npm --prefix site run sync:deps -- --dry-run` from the repository root.
 
