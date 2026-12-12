@@ -25,7 +25,7 @@ Northstar packages `northstar-bridge` as a portable, SHA-256-verified GitHub Rel
 Install directly into `agent-bus` (`v2.4.0+`) so the verified package persists in NATS JetStream KV (`ABEXT_REGISTRY_<ns>`) + Object Store (`ABEXT_BLOBS_<ns>`) and auto-loads on every `agent-bus` server start:
 
 ```bash
-agent-bus extension install ryanhelms/northstar@v0.2.0 --enable
+agent-bus extension install Helms-AI/northstar@v0.4.1 --enable
 agent-bus extension health --json
 ```
 

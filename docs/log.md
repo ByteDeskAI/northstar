@@ -2,6 +2,7 @@
 
 ## 2026-12-12
 
+- [Version 0.4.1](architecture/patterns.md) — The extension package and website now identify Helms-AI/northstar as their source repository.
 - Updated the [website configuration](architecture/patterns.md) to point to `Helms-AI/northstar` after the GitHub transfer.
 - Documented the [Northstar workbench and optional guide](architecture/patterns.md), shared Helms styles and locally served fonts.
 - Added the dependency preview command, the guarantee that failed lookups leave manifests unchanged, and the verification and GitHub App token requirements for direct updates. The workflow falls back to a pull request when either requirement is unmet.
