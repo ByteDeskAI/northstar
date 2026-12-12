@@ -6,7 +6,7 @@
   "summary": "Continuously evolve every repository's roadmap using Antigravity, Claude Code, and Codex — backed by standard GitHub Wikis, Mermaid dependency DAGs, Issues, Discussions, Milestones, Projects v2, and an event-driven EIP webhook router.",
   "marketplace": "ryanhelms/marketplace",
   "marketplaceAlias": "ryanhelms",
-  "repository": "https://github.com/ryanhelms/northstar",
+  "repository": "https://github.com/Helms-AI/northstar",
   "license": "MIT",
   "customDomain": "northstar.helms.ai",
   "harnesses": [
