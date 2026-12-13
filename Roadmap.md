@@ -1,4 +1,4 @@
-# Living Roadmap — `ryanhelms/northstar`
+# Living Roadmap — `Helms-AI/northstar`
 
 > Generated deterministically by **Northstar v0.3.0** from [Trajectory](Trajectory) and [Roadmap-Registry](Roadmap-Registry).
 > **Last run:** `2026-12-11T04:25:08.672Z` · **Analyzed SHA:** `ce518a0` · **Autonomy:** `full-auto` · **Peers:** `hybrid (Antigravity + Claude + Codex)`
@@ -91,15 +91,15 @@ flowchart LR
     rm_007 -.-> NS_3
     rm_010 -.-> NS_1
     rm_010 -.-> NS_2
-    click rm_001 "https://github.com/ryanhelms/northstar/issues/6" "Open Issue #6"
-    click rm_002 "https://github.com/ryanhelms/northstar/issues/7" "Open Issue #7"
-    click rm_003 "https://github.com/ryanhelms/northstar/issues/8" "Open Issue #8"
-    click rm_004 "https://github.com/ryanhelms/northstar/issues/9" "Open Issue #9"
-    click rm_005 "https://github.com/ryanhelms/northstar/issues/10" "Open Issue #10"
-    click rm_006 "https://github.com/ryanhelms/northstar/issues/11" "Open Issue #11"
-    click rm_007 "https://github.com/ryanhelms/northstar/issues/12" "Open Issue #12"
-    click rm_008 "https://github.com/ryanhelms/northstar/issues/13" "Open Issue #13"
-    click rm_010 "https://github.com/ryanhelms/northstar/issues/15" "Open Issue #15"
+    click rm_001 "https://github.com/Helms-AI/northstar/issues/6" "Open Issue #6"
+    click rm_002 "https://github.com/Helms-AI/northstar/issues/7" "Open Issue #7"
+    click rm_003 "https://github.com/Helms-AI/northstar/issues/8" "Open Issue #8"
+    click rm_004 "https://github.com/Helms-AI/northstar/issues/9" "Open Issue #9"
+    click rm_005 "https://github.com/Helms-AI/northstar/issues/10" "Open Issue #10"
+    click rm_006 "https://github.com/Helms-AI/northstar/issues/11" "Open Issue #11"
+    click rm_007 "https://github.com/Helms-AI/northstar/issues/12" "Open Issue #12"
+    click rm_008 "https://github.com/Helms-AI/northstar/issues/13" "Open Issue #13"
+    click rm_010 "https://github.com/Helms-AI/northstar/issues/15" "Open Issue #15"
 ```
 
 ## Impact vs. Effort Matrix
@@ -129,26 +129,26 @@ quadrantChart
 
 | ID | Step | Tier | Status | Effort / Impact | Risk | Depends On | GitHub | Pin |
 | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :---: |
-| `rm-001` | **v0.1.0 Browser-Native Strict TS Core, MCP/CLI & Atomic Design Site** | `! critical` | `✓ shipped` | `L` / `Transformative` | `Low` | — | [#6](https://github.com/ryanhelms/northstar/issues/6) · Milestone: `v0.1: Foundation` | 📌 |
-| `rm-002` | **Resumable Wiki Init & Live Dogfooding on ryanhelms/northstar** | `! critical` | `✓ shipped` | `S` / `High` | `Low` | `rm-001` | [#7](https://github.com/ryanhelms/northstar/issues/7) · [PR #20](https://github.com/ryanhelms/northstar/pull/20) · Milestone: `v0.2: Live Autonomy` | — |
-| `rm-003` | **Deploy Production Cloudflare Webhook Router Worker with Durable Objects** | `★ north-star` | `✓ shipped` | `L` / `Transformative` | `High` | `rm-001` | [#8](https://github.com/ryanhelms/northstar/issues/8) · [PR #18](https://github.com/ryanhelms/northstar/pull/18) · Milestone: `v0.2: Live Autonomy` | — |
-| `rm-004` | **Register SHA-256-Pinned northstar-bridge in Local agent-bus ExtensionHost** | `! critical` | `✓ shipped` | `M` / `High` | `Medium` | `rm-001` | [#9](https://github.com/ryanhelms/northstar/issues/9) · Milestone: `v0.2: Live Autonomy` | — |
-| `rm-005` | **Weekly Antigravity Scheduled Swarms & Anti-Groupthink Calibration** | `▲ very-important` | `◎ ready` | `S` / `High` | `Low` | `rm-002` | [#10](https://github.com/ryanhelms/northstar/issues/10) · Milestone: `v0.2: Live Autonomy` | — |
+| `rm-001` | **v0.1.0 Browser-Native Strict TS Core, MCP/CLI & Atomic Design Site** | `! critical` | `✓ shipped` | `L` / `Transformative` | `Low` | — | [#6](https://github.com/Helms-AI/northstar/issues/6) · Milestone: `v0.1: Foundation` | 📌 |
+| `rm-002` | **Resumable Wiki Init & Live Dogfooding on Helms-AI/northstar** | `! critical` | `✓ shipped` | `S` / `High` | `Low` | `rm-001` | [#7](https://github.com/Helms-AI/northstar/issues/7) · [PR #20](https://github.com/Helms-AI/northstar/pull/20) · Milestone: `v0.2: Live Autonomy` | — |
+| `rm-003` | **Deploy Production Cloudflare Webhook Router Worker with Durable Objects** | `★ north-star` | `✓ shipped` | `L` / `Transformative` | `High` | `rm-001` | [#8](https://github.com/Helms-AI/northstar/issues/8) · [PR #18](https://github.com/Helms-AI/northstar/pull/18) · Milestone: `v0.2: Live Autonomy` | — |
+| `rm-004` | **Register SHA-256-Pinned northstar-bridge in Local agent-bus ExtensionHost** | `! critical` | `✓ shipped` | `M` / `High` | `Medium` | `rm-001` | [#9](https://github.com/Helms-AI/northstar/issues/9) · Milestone: `v0.2: Live Autonomy` | — |
+| `rm-005` | **Weekly Antigravity Scheduled Swarms & Anti-Groupthink Calibration** | `▲ very-important` | `◎ ready` | `S` / `High` | `Low` | `rm-002` | [#10](https://github.com/Helms-AI/northstar/issues/10) · Milestone: `v0.2: Live Autonomy` | — |
 
 <details>
 <summary><strong><code>rm-001</code> — v0.1.0 Browser-Native Strict TS Core, MCP/CLI & Atomic Design Site</strong> (critical · shipped · consensus: <code>unanimous</code>)</summary>
 
 Zero-dependency browser-native lib/core/*.mts (DAG, GoF/EIP orchestration, webhook router library), Node 24 runtime adapters, 10-tool MCP server, 6 skills, SubprocessProtocolVersion=1 worker, OKF 0.2 docs, and live northstar.helms.ai site.
 
-- **North Star Alignment (NS-1, NS-2, NS-3):** Establishes the verified v0.1.0 shipped baseline published to ryanhelms/marketplace#40 and northstar.helms.ai.
+- **North Star Alignment (NS-1, NS-2, NS-3):** Establishes the verified v0.1.0 shipped baseline published to the marketplace and northstar.helms.ai.
 - **Confidence:** `High` · **Risk:** `Low` — 19 backend tests and 18 frontend specs pass; expand edge-case coverage as runtime features ship.
 - **Tags:** `foundation`, `typescript`, `gof`, `eip`, `atomic-design`
 - **Synergizes With:** `rm-002`, `rm-003`, `rm-004`
 - **Exit Criteria:**
   - [x] lib/core/*.mts has zero node:* imports and passes strict tsc --noEmit
   - [x] npm test (19 tests), site:test (18 specs + build), and claude plugin validate --strict pass
-  - [x] Published to ryanhelms/marketplace#40 and live on https://northstar.helms.ai
-- **Shipped Evidence:** commit 04f8a01; ryanhelms/marketplace#40; https://northstar.helms.ai/version.json
+  - [x] Published to the marketplace and live on https://northstar.helms.ai
+- **Shipped Evidence:** commit 04f8a01; https://github.com/Helms-AI/northstar/issues/6#issuecomment-7607958710; https://northstar.helms.ai/version.json
 - **Tri-Agent Consensus:**
   - **Claude (Strategist):** Baseline matches 04f8a01; note test breadth so future audits stay rigorous.
   - **Codex (Auditor):** Verified 19 tests, typecheck, rulebook sync, and static-site deploy validation pass at 04f8a01.
@@ -157,9 +157,9 @@ Zero-dependency browser-native lib/core/*.mts (DAG, GoF/EIP orchestration, webho
 </details>
 
 <details>
-<summary><strong><code>rm-002</code> — Resumable Wiki Init & Live Dogfooding on ryanhelms/northstar</strong> (critical · shipped · consensus: <code>unanimous</code>)</summary>
+<summary><strong><code>rm-002</code> — Resumable Wiki Init & Live Dogfooding on Helms-AI/northstar</strong> (critical · shipped · consensus: <code>unanimous</code>)</summary>
 
-Distinguish disabled wiki, missing first page, and auth/clone errors in CLI/MCP, preserve human-owned Trajectory byte-for-byte, and verify a zero-diff second sync on ryanhelms/northstar.
+Distinguish disabled wiki, missing first page, and auth/clone errors in CLI/MCP, preserve human-owned Trajectory byte-for-byte, and verify a zero-diff second sync on Helms-AI/northstar.
 
 - **North Star Alignment (NS-1):** NS-1 cannot be credible for sibling repos until Northstar's own repo passes a resumable, idempotent zero-diff second sync.
 - **Confidence:** `High` · **Risk:** `Low` — GitHub requires a 1-time Web UI first page before .wiki.git accepts git clone.
@@ -167,9 +167,9 @@ Distinguish disabled wiki, missing first page, and auth/clone errors in CLI/MCP,
 - **Synergizes With:** `rm-005`, `rm-006`
 - **Exit Criteria:**
   - [x] CLI and MCP distinguish published, previewed, staged, and failed wiki outcomes cleanly
-  - [x] All 6 canonical wiki pages live on ryanhelms/northstar with Trajectory.md preserved
+  - [x] All 6 canonical wiki pages live on Helms-AI/northstar with Trajectory.md preserved
   - [x] A second consecutive northstar_sync on an unchanged registry produces zero wiki or GitHub mutations
-- **Shipped Evidence:** ryanhelms/northstar#20; https://github.com/ryanhelms/northstar/releases/tag/v0.3.0; https://github.com/ryanhelms/northstar/wiki/Roadmap
+- **Shipped Evidence:** Helms-AI/northstar#20; https://github.com/Helms-AI/northstar/releases/tag/v0.3.0; https://github.com/Helms-AI/northstar/wiki/Roadmap
 - **Tri-Agent Consensus:**
   - **Claude (Strategist):** Separating disabled, uninitialized, and auth errors with a zero-diff second sync is the exact right gate.
   - **Codex (Auditor):** Require actionable recovery and byte-for-byte preservation of Trajectory and human pins.
@@ -191,7 +191,7 @@ Build and deploy a dedicated Cloudflare Worker (worker/) hosting createWebhookFe
   - [x] Missing secret, invalid X-Hub-Signature-256, or unapproved repo fails closed (401/403) with zero dispatches
   - [x] Deliveries persist before 202 ack; burst of 5+ events coalesces into one alarm-driven flush with zero duplicate effects
   - [x] Root package.json stays zero-dependency and lib/core/*.mts stays 100% browser-native
-- **Shipped Evidence:** ryanhelms/northstar#18; ryanhelms/northstar#19; https://northstar-webhook.killacoda.workers.dev/health
+- **Shipped Evidence:** Helms-AI/northstar#18; Helms-AI/northstar#19; https://northstar-webhook.killacoda.workers.dev/health
 - **Tri-Agent Consensus:**
   - **Claude (Strategist):** Deploy Worker + DO core first without blocking on the separate agent-bus WebhookExtension endpoint.
   - **Codex (Auditor):** Persist accepted deliveries before ack and prove alarm retries coalesce safely.
@@ -212,7 +212,7 @@ Wire scripts/northstar.mts extension with recoverable disk-backed inbound spooli
   - [x] Local agent-bus config registers northstar-bridge as a name-keyed subprocess extension with verified sha256 pin and room/marker filters
   - [x] agent-bus extension health reports northstar-bridge healthy via real initialize/health/shutdown handshake
   - [x] Inbound spool survives restart/nack without dropping items or emitting duplicate room posts; zero edits to agent-bus core
-- **Shipped Evidence:** https://github.com/ryanhelms/northstar/releases/tag/v0.2.0; ryanhelms/agent-bus#45; agent-bus extension health northstar-bridge -> ok:true (durable_spool:true)
+- **Shipped Evidence:** https://github.com/Helms-AI/northstar/releases/tag/v0.2.0; https://github.com/Helms-AI/northstar/issues/9#issuecomment-7608875007; agent-bus extension health northstar-bridge -> ok:true (durable_spool:true)
 - **Tri-Agent Consensus:**
   - **Claude (Strategist):** Ensure the bridge's GitHub write identity matches the anti-loop filter to avoid webhook loops.
   - **Codex (Auditor):** Use agent-bus's name-keyed map + sha256 pin and prove recoverable delivery through the real host.
@@ -223,7 +223,7 @@ Wire scripts/northstar.mts extension with recoverable disk-backed inbound spooli
 <details>
 <summary><strong><code>rm-005</code> — Weekly Antigravity Scheduled Swarms & Anti-Groupthink Calibration</strong> (very-important · ready · consensus: <code>unanimous</code>)</summary>
 
-Activate a recurring weekly Antigravity scheduled automation for ryanhelms/northstar requiring 3 attributable peer reviews (Antigravity, Claude Code, Codex) plus browser-native SwarmCalibrationAnalyzer telemetry tracking dissent rate, human_pin overrides, and rotating Round 2 Devil's Advocate nudges.
+Activate a recurring weekly Antigravity scheduled automation for Helms-AI/northstar requiring 3 attributable peer reviews (Antigravity, Claude Code, Codex) plus browser-native SwarmCalibrationAnalyzer telemetry tracking dissent rate, human_pin overrides, and rotating Round 2 Devil's Advocate nudges.
 
 - **North Star Alignment (NS-2):** Turns NS-2 from a one-off pilot into a self-calibrating weekly ritual that detects groupthink and drift automatically.
 - **Confidence:** `High` · **Risk:** `Low` — Use --ignore-user-config on headless Codex so user hooks cannot stall unattended runs.
@@ -244,10 +244,10 @@ Activate a recurring weekly Antigravity scheduled automation for ryanhelms/north
 
 | ID | Step | Tier | Status | Effort / Impact | Risk | Depends On | GitHub | Pin |
 | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :---: |
-| `rm-006` | **Harden GitHub Projects v2 Custom-Field Sync & Same-Run Attachment** | `▲ very-important` | `◇ proposed` | `L` / `High` | `Medium` | `rm-002` | [#11](https://github.com/ryanhelms/northstar/issues/11) · Milestone: `v0.3: Ecosystem Scale` | — |
-| `rm-007` | **Verified-Transition Unblocked-Issue Notifications (20-Event Gate)** | `▲ very-important` | `✕ blocked` | `M` / `Medium` | `Medium` | `rm-003`, `rm-004` | [#12](https://github.com/ryanhelms/northstar/issues/12) · Milestone: `v0.3: Ecosystem Scale` | — |
-| `rm-008` | **Onboard Sibling Plugins (agent-bus, rulebook, plugin-forge) to Northstar** | `▲ very-important` | `◇ proposed` | `M` / `High` | `Low` | `rm-002`, `rm-006` | [#13](https://github.com/ryanhelms/northstar/issues/13) · Milestone: `v0.3: Ecosystem Scale` | — |
-| `rm-010` | **Shift-Left PR Trajectory Compass Comment Action** | `▲ very-important` | `◇ proposed` | `M` / `High` | `Low` | `rm-002` | [#15](https://github.com/ryanhelms/northstar/issues/15) · Milestone: `v0.3: Ecosystem Scale` | — |
+| `rm-006` | **Harden GitHub Projects v2 Custom-Field Sync & Same-Run Attachment** | `▲ very-important` | `◇ proposed` | `L` / `High` | `Medium` | `rm-002` | [#11](https://github.com/Helms-AI/northstar/issues/11) · Milestone: `v0.3: Ecosystem Scale` | — |
+| `rm-007` | **Verified-Transition Unblocked-Issue Notifications (20-Event Gate)** | `▲ very-important` | `✕ blocked` | `M` / `Medium` | `Medium` | `rm-003`, `rm-004` | [#12](https://github.com/Helms-AI/northstar/issues/12) · Milestone: `v0.3: Ecosystem Scale` | — |
+| `rm-008` | **Onboard Sibling Plugins (agent-bus, rulebook, plugin-forge) to Northstar** | `▲ very-important` | `◇ proposed` | `M` / `High` | `Low` | `rm-002`, `rm-006` | [#13](https://github.com/Helms-AI/northstar/issues/13) · Milestone: `v0.3: Ecosystem Scale` | — |
+| `rm-010` | **Shift-Left PR Trajectory Compass Comment Action** | `▲ very-important` | `◇ proposed` | `M` / `High` | `Low` | `rm-002` | [#15](https://github.com/Helms-AI/northstar/issues/15) · Milestone: `v0.3: Ecosystem Scale` | — |
 
 <details>
 <summary><strong><code>rm-006</code> — Harden GitHub Projects v2 Custom-Field Sync & Same-Run Attachment</strong> (very-important · proposed · consensus: <code>unanimous</code>)</summary>
@@ -332,8 +332,8 @@ Ship a zero-dependency reusable GitHub Action running lib/core/*.mts on open PRs
 
 | ID | Step | Tier | Status | Effort / Impact | Risk | Depends On | GitHub | Pin |
 | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :---: |
-| `rm-009` | **Cross-Repo Portfolio Meta-Roadmap & Trigger Mesh** | `◌ maybe-later` | `⏸ parked` | `L` / `Transformative` | `Medium` | `rm-008` | [Disc #14](https://github.com/ryanhelms/northstar/discussions/14) | — |
-| `rm-012` | **Optional PR-Reviewable Mirror of Trajectory.md for High-Governance Repos** | `◌ maybe-later` | `◇ proposed` | `M` / `Medium` | `Medium` | `rm-002` | [Disc #17](https://github.com/ryanhelms/northstar/discussions/17) | — |
+| `rm-009` | **Cross-Repo Portfolio Meta-Roadmap & Trigger Mesh** | `◌ maybe-later` | `⏸ parked` | `L` / `Transformative` | `Medium` | `rm-008` | [Disc #14](https://github.com/Helms-AI/northstar/discussions/14) | — |
+| `rm-012` | **Optional PR-Reviewable Mirror of Trajectory.md for High-Governance Repos** | `◌ maybe-later` | `◇ proposed` | `M` / `Medium` | `Medium` | `rm-002` | [Disc #17](https://github.com/Helms-AI/northstar/discussions/17) | — |
 
 <details>
 <summary><strong><code>rm-009</code> — Cross-Repo Portfolio Meta-Roadmap & Trigger Mesh</strong> (maybe-later · parked · consensus: <code>unanimous</code>)</summary>
@@ -377,7 +377,7 @@ Evaluate whether Northstar should optionally support a PR-reviewable copy of Tra
 
 | ID | Step | Tier | Status | Effort / Impact | Risk | Depends On | GitHub | Pin |
 | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :---: |
-| `rm-011` | **Counterfactual Trajectory Branching & Memento Scenario Wargaming** | `✦ moonshot` | `💡 idea` | `XL` / `Transformative` | `High` | `rm-005` | [Disc #16](https://github.com/ryanhelms/northstar/discussions/16) | — |
+| `rm-011` | **Counterfactual Trajectory Branching & Memento Scenario Wargaming** | `✦ moonshot` | `💡 idea` | `XL` / `Transformative` | `High` | `rm-005` | [Disc #16](https://github.com/Helms-AI/northstar/discussions/16) | — |
 
 <details>
 <summary><strong><code>rm-011</code> — Counterfactual Trajectory Branching & Memento Scenario Wargaming</strong> (moonshot · idea · consensus: <code>majority</code>)</summary>

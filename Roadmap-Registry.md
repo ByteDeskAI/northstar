@@ -6,7 +6,7 @@
 
 ```yaml
 schema_version: 1
-repo: ryanhelms/northstar
+repo: Helms-AI/northstar
 last_run_at: "2026-12-11T04:25:08.672Z"
 last_analyzed_sha: ce518a0
 autonomy_mode: full-auto
@@ -24,7 +24,7 @@ steps:
   - id: rm-001
     title: "v0.1.0 Browser-Native Strict TS Core, MCP/CLI & Atomic Design Site"
     summary: "Zero-dependency browser-native lib/core/*.mts (DAG, GoF/EIP orchestration, webhook router library), Node 24 runtime adapters, 10-tool MCP server, 6 skills, SubprocessProtocolVersion=1 worker, OKF 0.2 docs, and live northstar.helms.ai site."
-    rationale: "Establishes the verified v0.1.0 shipped baseline published to ryanhelms/marketplace#40 and northstar.helms.ai."
+    rationale: "Establishes the verified v0.1.0 shipped baseline published to the marketplace and northstar.helms.ai."
     north_stars: [NS-1, NS-2, NS-3]
     tier: critical
     status: shipped
@@ -41,12 +41,12 @@ steps:
     exit_criteria:
       - "lib/core/*.mts has zero node:* imports and passes strict tsc --noEmit"
       - "npm test (19 tests), site:test (18 specs + build), and claude plugin validate --strict pass"
-      - "Published to ryanhelms/marketplace#40 and live on https://northstar.helms.ai"
+      - "Published to the marketplace and live on https://northstar.helms.ai"
     revisit_trigger: null
     human_pin: true
     shipped_evidence:
       - commit 04f8a01
-      - "ryanhelms/marketplace#40"
+      - "https://github.com/Helms-AI/northstar/issues/6#issuecomment-7607958710"
       - "https://northstar.helms.ai/version.json"
     github:
       issue: 6
@@ -61,8 +61,8 @@ steps:
       antigravity: Browser-native core shared seamlessly between Node 24 CLI/MCP and northstar.helms.ai.
     updated_at: 2026-12-11
   - id: rm-002
-    title: "Resumable Wiki Init & Live Dogfooding on ryanhelms/northstar"
-    summary: "Distinguish disabled wiki, missing first page, and auth/clone errors in CLI/MCP, preserve human-owned Trajectory byte-for-byte, and verify a zero-diff second sync on ryanhelms/northstar."
+    title: "Resumable Wiki Init & Live Dogfooding on Helms-AI/northstar"
+    summary: "Distinguish disabled wiki, missing first page, and auth/clone errors in CLI/MCP, preserve human-owned Trajectory byte-for-byte, and verify a zero-diff second sync on Helms-AI/northstar."
     rationale: "NS-1 cannot be credible for sibling repos until Northstar's own repo passes a resumable, idempotent zero-diff second sync."
     north_stars: [NS-1]
     tier: critical
@@ -79,14 +79,14 @@ steps:
     superseded_by: null
     exit_criteria:
       - "CLI and MCP distinguish published, previewed, staged, and failed wiki outcomes cleanly"
-      - All 6 canonical wiki pages live on ryanhelms/northstar with Trajectory.md preserved
+      - All 6 canonical wiki pages live on Helms-AI/northstar with Trajectory.md preserved
       - A second consecutive northstar_sync on an unchanged registry produces zero wiki or GitHub mutations
     revisit_trigger: null
     human_pin: false
     shipped_evidence:
-      - "ryanhelms/northstar#20"
-      - "https://github.com/ryanhelms/northstar/releases/tag/v0.3.0"
-      - "https://github.com/ryanhelms/northstar/wiki/Roadmap"
+      - "Helms-AI/northstar#20"
+      - "https://github.com/Helms-AI/northstar/releases/tag/v0.3.0"
+      - "https://github.com/Helms-AI/northstar/wiki/Roadmap"
     github:
       issue: 7
       pr: 20
@@ -124,8 +124,8 @@ steps:
     revisit_trigger: null
     human_pin: false
     shipped_evidence:
-      - "ryanhelms/northstar#18"
-      - "ryanhelms/northstar#19"
+      - "Helms-AI/northstar#18"
+      - "Helms-AI/northstar#19"
       - "https://northstar-webhook.killacoda.workers.dev/health"
     github:
       issue: 8
@@ -163,8 +163,8 @@ steps:
     revisit_trigger: null
     human_pin: false
     shipped_evidence:
-      - "https://github.com/ryanhelms/northstar/releases/tag/v0.2.0"
-      - "ryanhelms/agent-bus#45"
+      - "https://github.com/Helms-AI/northstar/releases/tag/v0.2.0"
+      - "https://github.com/Helms-AI/northstar/issues/9#issuecomment-7608875007"
       - "agent-bus extension health northstar-bridge -> ok:true (durable_spool:true)"
     github:
       issue: 9
@@ -180,7 +180,7 @@ steps:
     updated_at: 2026-12-11
   - id: rm-005
     title: "Weekly Antigravity Scheduled Swarms & Anti-Groupthink Calibration"
-    summary: "Activate a recurring weekly Antigravity scheduled automation for ryanhelms/northstar requiring 3 attributable peer reviews (Antigravity, Claude Code, Codex) plus browser-native SwarmCalibrationAnalyzer telemetry tracking dissent rate, human_pin overrides, and rotating Round 2 Devil's Advocate nudges."
+    summary: "Activate a recurring weekly Antigravity scheduled automation for Helms-AI/northstar requiring 3 attributable peer reviews (Antigravity, Claude Code, Codex) plus browser-native SwarmCalibrationAnalyzer telemetry tracking dissent rate, human_pin overrides, and rotating Round 2 Devil's Advocate nudges."
     rationale: Turns NS-2 from a one-off pilot into a self-calibrating weekly ritual that detects groupthink and drift automatically.
     north_stars: [NS-2]
     tier: very-important

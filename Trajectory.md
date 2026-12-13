@@ -1,4 +1,4 @@
-# Repository Trajectory — `ryanhelms/northstar`
+# Repository Trajectory — `Helms-AI/northstar`
 
 > **Human-owned North Star document.** Autonomous Northstar swarms read this page as their supreme compass and never overwrite it silently. Swarms may propose trajectory edits via [Idea Bank & Debates](Roadmap-Ideas) or GitHub Discussions.
 
@@ -21,7 +21,7 @@ Make `northstar` the canonical, zero-drift autonomous engineering compass across
 
 ## Target Horizons
 
-- **Now (0–4 weeks):** Dogfood Northstar live on `ryanhelms/northstar`, ship the production Cloudflare Webhook Router Worker, wire `northstar-bridge` into local `agent-bus`, and establish recurring weekly Antigravity scheduled runs.
+- **Now (0–4 weeks):** Dogfood Northstar live on `Helms-AI/northstar`, ship the production Cloudflare Webhook Router Worker, wire `northstar-bridge` into local `agent-bus`, and establish recurring weekly Antigravity scheduled runs.
 - **Next (1–3 months):** Harden Projects v2 custom-field syncing (`Tier`, `Horizon`, `Effort`, `Step ID`), add automated PR/Issue unblocked-dependency comments, and onboard sibling plugins (`agent-bus`, `rulebook`, `plugin-forge`).
 - **Later (3–12 months):** Portfolio-level multi-repo meta-roadmap aggregation across all repositories sharing `/wiki/Trajectory`, plus counterfactual strategy branching.
 

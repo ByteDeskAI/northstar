@@ -1,4 +1,4 @@
-# Idea Bank, Brainstorms & Debates — `ryanhelms/northstar`
+# Idea Bank, Brainstorms & Debates — `Helms-AI/northstar`
 
 > Speculative `maybe-later`, `moonshot`, and raw brainstorm items live here (and in GitHub Discussions) until promoted to [Roadmap](Roadmap).
 > **Steer with zero YAML edits:** react `🚀` on a linked GitHub Discussion to promote, `🤔` to keep deferred, or `👎` to reject into Non-Goals.
