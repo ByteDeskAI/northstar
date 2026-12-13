@@ -1,0 +1,153 @@
+{
+  "agent-bus extension install Helms-AI/northstar@v0.4.1 --enable\nagent-bus extension health --json": {
+    "harnessPrompt": "Install and enable Helms-AI/northstar v0.4.1 as an Agent Bus extension. Report extension health as JSON.",
+    "steps": [
+      {
+        "harnessPrompt": "Install Helms-AI/northstar v0.4.1 as an Agent Bus extension and enable it.",
+        "command": "agent-bus extension install Helms-AI/northstar@v0.4.1 --enable"
+      },
+      {
+        "harnessPrompt": "Report the health of the Agent Bus extensions in JSON.",
+        "command": "agent-bus extension health --json"
+      }
+    ]
+  },
+  "claude plugin marketplace add ryanhelms/marketplace\nclaude plugin install northstar@ryanhelms": "Add ryanhelms/marketplace to Claude Code and install Northstar.",
+  "claude -p --session-id \"$SESSION_UUID\" \\\n  --allowedTools \"Read,Grep,Glob,Bash(git log *),Bash(git status *)\" \\\n  --output-format json \"$CLAUDE_R1_PROMPT\"": "Run the first review prompt from CLAUDE_R1_PROMPT in SESSION_UUID. Allow only file reads, search and Git log and status. Return JSON.",
+  "codex exec --ignore-user-config -s read-only -c model_reasoning_effort='\"medium\"' -o /tmp/northstar-codex-r1.md \"$CODEX_R1_PROMPT\"": "Run the Codex first-round prompt in read-only mode with medium reasoning and no user configuration. Save the result in /tmp/northstar-codex-r1.md.",
+  "node scripts/northstar.mts webhook-route --event release --file payload.json": "Use Northstar to route the release webhook in payload.json.",
+  "northstar_status": {
+    "harnessPrompt": "Check the roadmap branch and wiki status for this repository without making changes.",
+    "command": "node scripts/northstar.mts status --wiki auto",
+    "mcp": "{\"name\":\"northstar_status\",\"arguments\":{\"wiki\":\"auto\"}}"
+  },
+  "northstar_init": {
+    "harnessPrompt": "Preview initializing this repository’s Northstar roadmap and wiki without publishing changes.",
+    "command": "node scripts/northstar.mts init --dry-run",
+    "mcp": "{\"name\":\"northstar_init\",\"arguments\":{\"dry_run\":true}}"
+  },
+  "northstar_reconcile": {
+    "harnessPrompt": "Preview how Northstar would reconcile the roadmap branch and wiki without pushing commits.",
+    "command": "node scripts/northstar.mts reconcile --dry-run",
+    "mcp": "{\"name\":\"northstar_reconcile\",\"arguments\":{\"dry_run\":true}}"
+  },
+  "northstar_harvest": {
+    "harnessPrompt": "Collect evidence for the roadmap review, including up to 20 commits since the last run.",
+    "command": "node scripts/northstar.mts harvest --limit 20",
+    "mcp": "{\"name\":\"northstar_harvest\",\"arguments\":{\"commit_limit\":20}}"
+  },
+  "northstar_validate": {
+    "harnessPrompt": "Validate Roadmap-Registry.md and report broken references, dependency cycles and schema errors.",
+    "command": "node scripts/northstar.mts validate --file Roadmap-Registry.md",
+    "mcp": "{\"name\":\"northstar_validate\",\"arguments\":{\"registry_path\":\"Roadmap-Registry.md\"}}"
+  },
+  "northstar_render": {
+    "harnessPrompt": "Render the wiki pages, diagrams and scorecard from Roadmap-Registry.md for review.",
+    "command": "node scripts/northstar.mts render --file Roadmap-Registry.md",
+    "mcp": "{\"name\":\"northstar_render\",\"arguments\":{\"registry_path\":\"Roadmap-Registry.md\"}}"
+  },
+  "northstar_merge": "Merge the review proposals and votes while preserving pinned roadmap decisions.",
+  "northstar_step_upsert": "Create or update the roadmap step I specify and preserve its human decisions.",
+  "northstar_sync": {
+    "harnessPrompt": "Preview synchronizing the roadmap in Roadmap-Registry.md to GitHub without publishing any changes.",
+    "command": "node scripts/northstar.mts sync --file Roadmap-Registry.md --dry-run",
+    "mcp": "{\"name\":\"northstar_sync\",\"arguments\":{\"registry_markdown\":\"<contents of Roadmap-Registry.md>\",\"dry_run\":true}}"
+  },
+  "northstar_swarm_statement": {
+    "harnessPrompt": "Prepare the Antigravity swarm statement and review prompts for this repository.",
+    "command": "node scripts/northstar.mts swarm-statement --json",
+    "mcp": "{\"name\":\"northstar_swarm_statement\",\"arguments\":{}}"
+  },
+  "northstar_webhook_route": {
+    "harnessPrompt": "Show how Northstar routes the sample GitHub issues event in payload.json with action set to opened.",
+    "command": "node scripts/northstar.mts webhook-route --event issues --file payload.json",
+    "mcp": "{\"name\":\"northstar_webhook_route\",\"arguments\":{\"event\":\"issues\",\"payload\":{\"action\":\"opened\"}}}"
+  },
+  "claude -p": "Send my review prompt to Claude in noninteractive mode.",
+  "claude -p --session-id <UUID>": "Use the specified Claude session ID for the noninteractive review.",
+  "codex exec": "Run this task in a noninteractive Codex session.",
+  "codex exec -s read-only": "Review this checkout in a read-only Codex session.",
+  "/automation": "Open automation management for this workflow.",
+  "/swarm": "Start a Northstar roadmap review with the available harnesses.",
+  "agent-bus extension dlq replay northstar-bridge": "Replay the failed messages for the northstar-bridge extension.",
+  "agent-bus extension pause northstar-bridge": "Pause the northstar-bridge Agent Bus extension.",
+  "claude -p --resume \"$SESSION_UUID\" --allowedTools \"Read,Grep,Glob\" --output-format json \"$ROUND2_PROMPT\"": "Resume SESSION_UUID for the second review with only Read, Grep and Glob available. Return JSON.",
+  "codex exec resume --ignore-user-config -c model_reasoning_effort='\"low\"' <SESSION_ID> -o /tmp/northstar-codex-r2.md \"$ROUND2_PROMPT\"": "Resume the selected Codex session for the second review using low reasoning effort. Ignore user settings and write the result to /tmp/northstar-codex-r2.md.",
+  "gh browse --wiki --repo <owner>/<repo>": "Open the GitHub wiki for the repository I select.",
+  "git log": "Show this branch’s commit history.",
+  "node scripts/northstar.mts mcp": "Launch Northstar’s MCP server over standard input and output.",
+  "node scripts/northstar.mts reconcile": "Reconcile the current Northstar roadmap with this repository.",
+  "node scripts/northstar.mts status": "Show the current Northstar roadmap and wiki status without making changes.",
+  "northstar init": "Initialize Northstar for this repository.",
+  "northstar reconcile": "Bring Northstar’s roadmap and repository artifacts back into sync.",
+  "npm --prefix site run sync:deps -- --dry-run": "Preview the shared package updates for the site without changing files.",
+  "validate --file <path>": {
+    "harnessPrompt": "Validate Roadmap-Registry.md and report broken references, dependency cycles and schema errors.",
+    "command": "node scripts/northstar.mts validate --file Roadmap-Registry.md",
+    "mcp": "{\"name\":\"northstar_validate\",\"arguments\":{\"registry_path\":\"Roadmap-Registry.md\"}}"
+  },
+  "render --file <path>": {
+    "harnessPrompt": "Render the wiki pages, diagrams and scorecard from Roadmap-Registry.md for review.",
+    "command": "node scripts/northstar.mts render --file Roadmap-Registry.md",
+    "mcp": "{\"name\":\"northstar_render\",\"arguments\":{\"registry_path\":\"Roadmap-Registry.md\"}}"
+  },
+  "swarm-statement": {
+    "harnessPrompt": "Prepare the Antigravity swarm statement and review prompts for this repository.",
+    "command": "node scripts/northstar.mts swarm-statement --json",
+    "mcp": "{\"name\":\"northstar_swarm_statement\",\"arguments\":{}}",
+    "inline": true
+  },
+  "webhook-route --event <e> --file <p>": {
+    "harnessPrompt": "Show how Northstar routes the sample GitHub issues event in payload.json with action set to opened.",
+    "command": "node scripts/northstar.mts webhook-route --event issues --file payload.json",
+    "mcp": "{\"name\":\"northstar_webhook_route\",\"arguments\":{\"event\":\"issues\",\"payload\":{\"action\":\"opened\"}}}"
+  },
+  "/plugins": "Open the plugin manager in this harness so I can review and enable installed plugins.",
+  "spi-provider": {
+    "harnessPrompt": "Start Northstar’s context provider over standard input and output.",
+    "command": "node scripts/northstar.mts spi-provider",
+    "inline": true
+  },
+  "spi-register": {
+    "harnessPrompt": "Register Northstar’s context provider descriptor in my Harness SPI home directory.",
+    "command": "node scripts/northstar.mts spi-register",
+    "inline": true
+  },
+  "northstar_step_upsert(human_pin: true, sync: true)": {
+    "harnessPrompt": "After I confirm the existing roadmap step rm-001, pin it as a human decision, validate the roadmap and synchronize the result to GitHub.",
+    "mcp": "{\"name\":\"northstar_step_upsert\",\"arguments\":{\"step\":{\"id\":\"rm-001\"},\"human_pin\":true,\"sync\":true}}"
+  },
+  "node scripts/northstar.mts <cmd>": {
+    "harnessPrompt": "Show me the commands and options available from the Northstar CLI.",
+    "command": "node scripts/northstar.mts help"
+  },
+  "node scripts/northstar.mts <command>": {
+    "harnessPrompt": "Show me the commands and options available from the Northstar CLI.",
+    "command": "node scripts/northstar.mts help"
+  },
+  "status [--wiki auto|off]": {
+    "harnessPrompt": "Check the roadmap branch and wiki status for this repository without making changes.",
+    "command": "node scripts/northstar.mts status --wiki auto",
+    "mcp": "{\"name\":\"northstar_status\",\"arguments\":{\"wiki\":\"auto\"}}"
+  },
+  "init [--enable-wiki] [--open-wiki] [--wiki auto|off] [--trajectory <path>] [--dry-run] [--no-push]": {
+    "harnessPrompt": "Preview initializing this repository’s Northstar roadmap and wiki without publishing changes.",
+    "command": "node scripts/northstar.mts init --dry-run",
+    "mcp": "{\"name\":\"northstar_init\",\"arguments\":{\"dry_run\":true}}"
+  },
+  "reconcile [--wiki auto|off] [--dry-run] [--no-push]": {
+    "harnessPrompt": "Preview how Northstar would reconcile the roadmap branch and wiki without pushing commits.",
+    "command": "node scripts/northstar.mts reconcile --dry-run",
+    "mcp": "{\"name\":\"northstar_reconcile\",\"arguments\":{\"dry_run\":true}}"
+  },
+  "harvest [--limit <n>] [--wiki auto|off]": {
+    "harnessPrompt": "Collect evidence for the roadmap review, including up to 20 commits since the last run.",
+    "command": "node scripts/northstar.mts harvest --limit 20",
+    "mcp": "{\"name\":\"northstar_harvest\",\"arguments\":{\"commit_limit\":20}}"
+  },
+  "sync --file <path> [--base-revision <sha>] [--wiki auto|off] [--mode ...] [--dry-run] [--no-push]": {
+    "harnessPrompt": "Preview synchronizing the roadmap in Roadmap-Registry.md to GitHub without publishing any changes.",
+    "command": "node scripts/northstar.mts sync --file Roadmap-Registry.md --dry-run",
+    "mcp": "{\"name\":\"northstar_sync\",\"arguments\":{\"registry_markdown\":\"<contents of Roadmap-Registry.md>\",\"dry_run\":true}}"
+  }
+}
