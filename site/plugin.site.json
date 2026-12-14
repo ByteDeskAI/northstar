@@ -22,7 +22,7 @@
       "label": "OpenAI Codex",
       "harnessPrompt": "Add Helms-AI/marketplace to Codex from GitHub.",
       "command": "codex plugin marketplace add https://github.com/Helms-AI/marketplace",
-      "note": "Enable northstar@ryanhelms via /plugins."
+      "note": "Open the Codex plugins menu and enable northstar@ryanhelms."
     },
     {
       "id": "antigravity",
