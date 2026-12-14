@@ -33,7 +33,7 @@ function Site(): ReactElement {
 
   return (
     <>
-      <ProductIdentity slug="northstar" description="The agents navigate a roadmap together. Pick a milestone and watch the compass move." />
+      <ProductIdentity tag={__PLUGIN_META__.tag} />
       <link rel="license" href={geist} title="Geist" />
       <link rel="license" href={geistMono} title="Geist Mono" />
       <link rel="license" href={spaceGrotesk} title="Space Grotesk" />
