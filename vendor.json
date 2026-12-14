@@ -9,6 +9,7 @@
     ".mcp.json",
     "mcp_config.json",
     "capabilities.json",
+    "operations.spec.json",
     "lib",
     "scripts",
     "skills",
