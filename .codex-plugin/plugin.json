@@ -1,19 +1,19 @@
 {
   "name": "northstar",
   "version": "0.5.7",
-  "description": "Autonomous tri-agent (Antigravity, Claude Code, Codex) roadmap and trajectory system backed by GitHub Wikis, Issues, Discussions, Milestones, and Projects v2.",
+  "description": "ByteDeskAI · Northstar — Keep roadmaps, issues and milestones connected as a project changes.",
   "author": {
     "name": "ryanhelms",
     "url": "https://github.com/Helms-AI/northstar"
   },
-  "repository": "https://github.com/Helms-AI/northstar",
+  "repository": "https://github.com/ByteDeskAI/northstar",
   "license": "MIT",
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
-    "displayName": "Northstar",
-    "shortDescription": "Tri-agent evolving roadmaps backed by GitHub Wikis, Issues & Discussions",
-    "developerName": "ryanhelms",
+    "displayName": "ByteDeskAI · Northstar",
+    "shortDescription": "Keep roadmaps, issues and milestones connected as a project changes.",
+    "developerName": "ByteDeskAI",
     "defaultPrompt": [
       "Initialize Northstar Trajectory and GitHub labels for this repository",
       "Run the tri-agent Northstar roadmap swarm in full-auto mode",
