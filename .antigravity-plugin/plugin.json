@@ -1,14 +1,14 @@
 {
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "northstar",
-  "displayName": "Northstar",
+  "displayName": "ByteDeskAI · Northstar",
   "version": "0.5.7",
-  "description": "Autonomous tri-agent (Antigravity, Claude Code, Codex) roadmap and trajectory system backed by GitHub Wikis, Issues, Discussions, Milestones, and Projects v2.",
+  "description": "ByteDeskAI · Northstar — Keep roadmaps, issues and milestones connected as a project changes.",
   "author": {
     "name": "ryanhelms"
   },
-  "repository": "https://github.com/Helms-AI/northstar",
-  "homepage": "https://northstar.helms.ai",
+  "repository": "https://github.com/ByteDeskAI/northstar",
+  "homepage": "https://bytedesk.ai/open-source/northstar",
   "license": "MIT",
   "keywords": [
     "northstar",
